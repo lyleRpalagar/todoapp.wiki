@@ -1,7 +1,7 @@
 ## Getting Started
 > Prerequisites.
 
-Download (Android Studio)[https://developer.android.com/studio]
+Download [Android Studio](https://developer.android.com/studio)
 
 ### Connect Code To Android Studios
 
